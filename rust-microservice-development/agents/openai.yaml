@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rust Microservice Development"
+  short_description: "Model and harden production Rust services"
+  default_prompt: "Use $rust-microservice-development to review this Rust service's domain model and production readiness."
